@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\KingPC\\Desktop\\VisualStudio扩展插件开发\\hhFindDesignerCtrl\\hhFindDesignerCtrl\\hhFindDesignerCtrl.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\KingPC\\Desktop\\VisualStudio扩展插件开发\\hhFindDesignerCtrl\\hhFindDesignerCtrl\\hhFindDesignerCtrl.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\KingPC\\Desktop\\VisualStudio扩展插件开发\\hhFindDesignerCtrl\\hhFindDesignerCtrl\\hhFindDesignerCtrl.csproj",
+        "projectName": "hhFindDesignerCtrl",
+        "projectPath": "C:\\Users\\KingPC\\Desktop\\VisualStudio扩展插件开发\\hhFindDesignerCtrl\\hhFindDesignerCtrl\\hhFindDesignerCtrl.csproj",
+        "packagesPath": "C:\\Users\\KingPC\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\KingPC\\Desktop\\VisualStudio扩展插件开发\\hhFindDesignerCtrl\\hhFindDesignerCtrl\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "UsingMicrosoftNETSdk": false,
+        "configFilePaths": [
+          "C:\\Users\\KingPC\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net472": {
+          "dependencies": {
+            "Microsoft.VSSDK.BuildTools": {
+              "target": "Package",
+              "version": "[17.9.4062, )"
+            },
+            "Microsoft.VisualStudio.SDK": {
+              "include": "Compile, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[17.9.34728.123, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-arm64": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}
